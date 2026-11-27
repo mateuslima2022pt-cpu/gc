@@ -9,12 +9,12 @@ if (!(Test-Path -LiteralPath $schemaFile) -or !(Test-Path -LiteralPath $diagnost
 $config=Get-Content -LiteralPath $configPath -Raw | ConvertFrom-Json
 if ($config.db.database -ine 'gc') { throw 'O banco configurado nao e gc. Nenhuma alteracao foi aplicada.' }
 $builder=[System.Data.SqlClient.SqlConnectionStringBuilder]::new()
-$builder.DataSource=[string]$config.db.server
-$builder.InitialCatalog='gc'
-$builder.IntegratedSecurity=$true
-$builder.Encrypt=$true
-$builder.TrustServerCertificate=$true
-$builder.ConnectTimeout=10
+$builder['Data Source']=[string]$config.db.server
+$builder['Initial Catalog']='gc'
+$builder['Integrated Security']=$true
+$builder['Encrypt']=$true
+$builder['TrustServerCertificate']=$true
+$builder['Connect Timeout']=10
 $connection=[System.Data.SqlClient.SqlConnection]::new($builder.ConnectionString)
 $transaction=$null
 try {
