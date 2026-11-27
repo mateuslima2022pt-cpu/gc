@@ -73,7 +73,8 @@ try {
     $tempConfig=Join-Path (Split-Path -Parent $configPath) ('config-'+[guid]::NewGuid().ToString('N')+'.tmp')
     try {
         [IO.File]::WriteAllText($tempConfig,($config | ConvertTo-Json -Depth 10),[Text.UTF8Encoding]::new($false))
-        [IO.File]::Replace($tempConfig,$configPath,$null)
+        $backupConfig=Join-Path (Split-Path -Parent $configPath) ('config-before-'+[guid]::NewGuid().ToString('N')+'.bak')
+        [IO.File]::Replace($tempConfig,$configPath,$backupConfig,$true)
     } finally { if (Test-Path -LiteralPath $tempConfig) { Remove-Item -LiteralPath $tempConfig -Force } }
     $sqlPassword=$null
     $config.db.password=$null
