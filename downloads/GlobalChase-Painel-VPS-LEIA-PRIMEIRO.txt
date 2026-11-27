@@ -1,0 +1,88 @@
+GLOBAL CHASE - PAINEL PHP PARA VPS - v0.2.0
+
+DESTINO
+Extraia este pacote em C:\GlobalChasePainel.
+As paginas publicas ficam em C:\GlobalChasePainel\GlobalChase.
+O site aprovado e o GCAdmin nao sao alterados por este pacote.
+PHP e SQL Server precisam rodar na VPS. A hospedagem da previa do site nao executa PHP.
+
+REQUISITOS
+- PHP 8.x para Windows, com PDO_SQLSRV compativel com sua versao, TS/NTS e x64/x86.
+- Microsoft ODBC Driver 17 ou 18 para SQL Server (17 ja estava instalado na VPS).
+- SQL Server local: tcp:127.0.0.1,57426; banco gc.
+- PowerShell como Administrador para configurar a pasta privada.
+O pacote nao instala PHP, IIS ou extensoes automaticamente.
+
+PRIMEIRA CONFIGURACAO - dentro da VPS
+1. Abra PowerShell como Administrador e entre em C:\GlobalChasePainel.
+2. Execute:
+   powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\Configurar-Painel.ps1
+   Se o PHP estiver em outro lugar, acrescente -PhpPath "C:\xampp\php\php.exe".
+3. Informe o usuario SQL e a senha quando solicitado. Nao envie essa senha no chat.
+   A rotina cria apenas PanelAdminUsers e PanelAuditLog se ainda nao existirem.
+   Nenhuma tabela do jogo e modificada pela instalacao.
+4. Crie o administrador do painel:
+   .\Criar-Administrador.ps1 -PhpPath "C:\php\php.exe" -Nome "admin_ice"
+   Use uma senha exclusiva de pelo menos 16 caracteres.
+   Este administrador nao recebe GM no jogo.
+5. Inicie a validacao local:
+   .\Iniciar-Painel-Local.ps1 -PhpPath "C:\php\php.exe"
+6. Na VPS, abra:
+   http://127.0.0.1:8088/GlobalChase/login.php
+   Teste primeiro uma conta de jogador existente, depois o administrador do painel.
+
+CONFIGURACAO PRIVADA
+C:\ProgramData\GlobalChasePanel\config.private.json
+Somente SYSTEM e Administradores recebem permissao na configuracao inicial.
+Para IIS, conceda leitura desse arquivo e Modify da pasta storage apenas a identidade
+especifica do pool que executara o PHP. Configure PHP FastCGI e HTTPS antes de abrir
+para jogadores. A raiz publica no IIS deve ser somente a pasta GlobalChase, exposta
+como /GlobalChase. Nao exponha tools, tests, scripts PowerShell ou a pasta privada.
+Este pacote inclui web.config para ocultar includes e config.php.
+
+SALDOS
+- GP: Users.gamePoint.
+- Cash: compara CashUsers.Cash com VCGAVirtualCash.VCPoint.
+  Com cash_source=auto, valores divergentes nao sao apresentados como saldo confirmado.
+  A administracao deve definir CashUsers OU VCGAVirtualCash apos conferir o saldo no jogo.
+- GPoint: nao foi adivinhado. Configure gpoint_table, gpoint_column e gpoint_key
+  depois de conferir o resultado de sql\Auditar-Painel.sql.
+- Os personagens e niveis sao consultados em Characters pelo Login da conta autenticada.
+- Alterar senha/e-mail exige a senha atual e conta desconectada do jogo.
+- Usuarios normais nao acessam nem recebem as telas administrativas.
+
+ADMINISTRACAO
+Perfis: owner/admin alteram; support apenas consulta.
+features.admin_writes inicia false para permitir validar as procedures primeiro.
+Depois de validar cash_source, up_add_gp e US_web_info_ban_account com o SQL do servidor,
+altere para true no arquivo privado. Nao habilite antes de conferir as definitions.
+A rotina de bloqueio foi mantida compativel com a chamada do painel original
+(@action=1, que aparenta alternar o bloqueio); o estado final precisa ser confirmado.
+Cada alteracao exige motivo, confirmacao e jogador desconectado. Ela registra antes/depois
+em PanelAuditLog na mesma transacao. Falhas nao sao apresentadas como sucesso.
+As ferramentas GM/reset/inventario/eventos do prototipo nao foram habilitadas.
+
+CADASTRO
+features.register inicia false ate validar US_WEB_REGISTER_ACCOUNT.
+Ao habilitar, o cadastro exige tres personagens: 0,1,2; nivel 1, Exp 2020;
+GP 500 e CashUsers zerado. Se a procedure produzir outra configuracao, a transacao
+sera revertida. Nao altera personagens de contas existentes.
+Se o servidor tiver outro GP inicial, alinhe a procedure e a validacao antes de liberar.
+
+GUILDAS E PAGAMENTOS
+Guildas aparecem no menu do jogador, com aviso de preparacao. Nao gravam guildas no banco.
+Comprar Cash e Pacote Fundador aceitam links HTTPS configurados pela equipe; nao ha
+processamento de pagamentos, cupons ou creditos automaticos. links.cash e links.founder
+estao vazios. Caixa da Guilda permanece para a ultima etapa.
+
+VALIDACAO E LIMITES
+Sintaxe verificada com PHP 8.4; testes locais de regras de cash, permissoes e valores.
+Scripts PowerShell verificados pelo parser. SQL nao foi executado na sua VPS.
+Necessario conferir localmente as procedures, suas assinaturas, tabelas e permissoes.
+O servidor embutido do PHP e apenas para validacao local, nao para producao.
+A primeira liberacao publica exige IIS/HTTPS, usuario SQL com permissoes minimas e
+mapeamento do endereco HTTPS do painel no site aprovado.
+
+COMPARTILHAR RESULTADOS
+Envie apenas o diagnostico e o resultado de sql\Auditar-Painel.sql.
+Nao envie config.private.json, senhas ou cookies de sessao.
