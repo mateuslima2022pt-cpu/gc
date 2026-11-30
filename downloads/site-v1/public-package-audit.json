@@ -1,0 +1,325 @@
+{
+  "purpose": "Public static GPG and Global Chase website transfer to the existing mateuslima2022pt-cpu/gc repository requested by its user. No panel PHP or private runtime configuration included.",
+  "zip_sha256": "8be91f65c5e2889c4a4b67d132cbebb585caf7a8b5b781547459e6e17ec5f590",
+  "checks": [
+    "All 52 ZIP entries enumerated with hashes",
+    "Raster image formats validated",
+    "Only HTML CSS JS MJS JSON SVG PNG JPEG",
+    "No PHP SQL server configuration private JSON env files or credentials",
+    "All text scanned for private keys cloud tokens and credential literals"
+  ],
+  "files": [
+    {
+      "path": "company.js",
+      "bytes": 8598,
+      "sha256": "e8c7a82743d9080cb87a17cee718bb39570f08a4094bd487a8199ca44cf61f83",
+      "type": "text"
+    },
+    {
+      "path": "app.js",
+      "bytes": 52822,
+      "sha256": "dac86f84a4c95a17573da3b936e910698db23e3d206da3d82d3175d025eaf508",
+      "type": "text"
+    },
+    {
+      "path": "chase-i18n.js",
+      "bytes": 25265,
+      "sha256": "4a381d65b562365dc875b1918fdf39d0e5c669376489e4adcd89573471cdbe97",
+      "type": "text"
+    },
+    {
+      "path": "chase.css",
+      "bytes": 34335,
+      "sha256": "1e0e70c50d78c03bfe95856fccf18d1e65ca203e302c511e3c37aee14b184be8",
+      "type": "text"
+    },
+    {
+      "path": "style.css",
+      "bytes": 23104,
+      "sha256": "bc10146c5c8a8897835b1616993940364b327ee99ab2c3ee338b1031014e7f09",
+      "type": "text"
+    },
+    {
+      "path": "site-config.js",
+      "bytes": 184,
+      "sha256": "97e6d33b6ac519f38620e47ff14efff56465490cc3af4edc24397bc23ce21043",
+      "type": "text"
+    },
+    {
+      "path": "classic.css",
+      "bytes": 38905,
+      "sha256": "1ec049a4cd659fea41a9066584c226642c3c9417dba73e69176a71995e82ead1",
+      "type": "text"
+    },
+    {
+      "path": "index.html",
+      "bytes": 7131,
+      "sha256": "a622ac94871bf70683ac6c3aa2f1bfc233ce5b99a3e35a32d9ffcfbfc3255986",
+      "type": "text"
+    },
+    {
+      "path": "company.css",
+      "bytes": 12099,
+      "sha256": "ced8808736e3bb248469cd566750954d7f1ca61d5513e97c5eb271a25de4aa69",
+      "type": "text"
+    },
+    {
+      "path": "models.mjs",
+      "bytes": 3974,
+      "sha256": "a8d32cb0bcef05e8664c6cd0cbdb70a7ebe82fc4d05e509a112d104c488c4634",
+      "type": "text"
+    },
+    {
+      "path": "chase-i18n.css",
+      "bytes": 1105,
+      "sha256": "33ab49f0e370dc093f09981c6dc11a03c2b396e4d156245e999daf4f7d3b6deb",
+      "type": "text"
+    },
+    {
+      "path": "celestial-site.css",
+      "bytes": 13363,
+      "sha256": "9fd2626d16a58a61c671f50d1f9b831e05a518318313a6c98b02e85b2af14796",
+      "type": "text"
+    },
+    {
+      "path": "chase-translations.json",
+      "bytes": 22858,
+      "sha256": "ae653107d353ffe1bd422bae889fe061892bced948c1bbf7e4db30aad51a3475",
+      "type": "text"
+    },
+    {
+      "path": "company-translations.json",
+      "bytes": 5592,
+      "sha256": "e5cb6f02353bbb57055435faf62e9d6999cea9410e9f4fe5002aebf90200569b",
+      "type": "text"
+    },
+    {
+      "path": "empire.css",
+      "bytes": 11199,
+      "sha256": "68a4eedf3174f9001231bba5fa0e87266c93ce98777d6993fb9f34d777b848b4",
+      "type": "text"
+    },
+    {
+      "path": "painelglobalchase/index.html",
+      "bytes": 729,
+      "sha256": "758392ba2e5f5eb5f55c29601af72b0a896e56fef6f52e5e5db678d2b901144f",
+      "type": "text"
+    },
+    {
+      "path": "globalchase/index.html",
+      "bytes": 5327,
+      "sha256": "45a45cafd9c80e62c94317bf4851f2cb5608660042ccaf4631905a80697c2325",
+      "type": "text"
+    },
+    {
+      "path": "globalchase/informacoes/index.html",
+      "bytes": 8522,
+      "sha256": "0bba0aeaeaa3c1a954ba6244e86e9213f65a36b3d4f91659cc48e807a51b4530",
+      "type": "text"
+    },
+    {
+      "path": "globalchase/ranking/index.html",
+      "bytes": 2235,
+      "sha256": "0e70057ea59d99aabb154a3ff3a79d110e9295bc4b1576ca17fc0a72842ab3e5",
+      "type": "text"
+    },
+    {
+      "path": "globalchase/noticias/index.html",
+      "bytes": 5215,
+      "sha256": "eeb9a1bbfb61f5491c2ee75fa9949d803a061c5541532818f42bfb34d8ee338e",
+      "type": "text"
+    },
+    {
+      "path": "assets/bermesiah-classic.svg",
+      "bytes": 3530,
+      "sha256": "458cc5a06079a9b2d2026a8b19ff5a8f44a1a6e2fe46bc061e17b9938afbb84e",
+      "type": "text"
+    },
+    {
+      "path": "assets/cazeaje-world.png",
+      "bytes": 2959253,
+      "sha256": "0abb4fdc13320767b3c47350c11ef2770bc22d916bd4ee6e8ff413bca2db78bc",
+      "type": "verified raster image"
+    },
+    {
+      "path": "assets/celestial-world.png",
+      "bytes": 2419945,
+      "sha256": "fa853a89712f7980e16ad5609745066d25dd047cf0e570af136a54cb1a5b9e06",
+      "type": "verified raster image"
+    },
+    {
+      "path": "assets/classic-pc-portraits.png",
+      "bytes": 2122845,
+      "sha256": "33c96e09e53a3a7db0ba5751f379b0f924ca1723970674d8f948e3d69d5f9928",
+      "type": "verified raster image"
+    },
+    {
+      "path": "assets/crest.svg",
+      "bytes": 303,
+      "sha256": "f74d99a1f4e4065b5025af6dda37e5c206be9a86895c03c7f9a95675928d6836",
+      "type": "text"
+    },
+    {
+      "path": "assets/elesis-avatar.png",
+      "bytes": 1661838,
+      "sha256": "909b8c5b50d6162dfa814d1e7a245614e3f7ed3f0d29f0fdc0a8ec7c759ad637",
+      "type": "verified raster image"
+    },
+    {
+      "path": "assets/elesis-create-account.png",
+      "bytes": 2276205,
+      "sha256": "5a55c4ef73f7dc19ab59b135ebdc32f104faec3697c10e92da9f6d5b796d2928",
+      "type": "verified raster image"
+    },
+    {
+      "path": "assets/empire-cathedral-scenery.png",
+      "bytes": 2005199,
+      "sha256": "42589fa2cc9493655f897615263fab6912e01a5b1c536e0b96c5a6527a95b3ee",
+      "type": "verified raster image"
+    },
+    {
+      "path": "assets/flag-br.svg",
+      "bytes": 4160,
+      "sha256": "e0215eff9f53b0236db885963ac45d6baea52e10ce33ceafdbe0eb1820d21160",
+      "type": "text"
+    },
+    {
+      "path": "assets/flag-es.svg",
+      "bytes": 153035,
+      "sha256": "d672868d51fc5b4f2d76f510c9360a4401bdb3ca805349bd04cb4ba277d5b379",
+      "type": "text"
+    },
+    {
+      "path": "assets/flag-us.svg",
+      "bytes": 765,
+      "sha256": "e1792c011daad918fdbd99a21f7f46fd71018ffd052af5a7d7faf9954d593e31",
+      "type": "text"
+    },
+    {
+      "path": "assets/global-private-games-logo.png",
+      "bytes": 572462,
+      "sha256": "4346629d381fdc1fc7ddfbeb5a9ee6ab26946fc19916942215a9578836c60f47",
+      "type": "verified raster image"
+    },
+    {
+      "path": "assets/global-private-games-worlds.png",
+      "bytes": 2556143,
+      "sha256": "a255f28a7c28e6f61361caedd14a79531dbf0d401f978b87eed87bcb60a024c3",
+      "type": "verified raster image"
+    },
+    {
+      "path": "assets/globalchase-character-portraits.png",
+      "bytes": 2248129,
+      "sha256": "39c4a8ad4323c6d54c620d078436174547134bf199056ff2ac94dd3a47ffbc4a",
+      "type": "verified raster image"
+    },
+    {
+      "path": "assets/globalchase-empire-background.png",
+      "bytes": 2256401,
+      "sha256": "e2b88c0a5bab67afa060c3e94513a2cde2e5ce55f8fd7d1e17a437ee5d419a0e",
+      "type": "verified raster image"
+    },
+    {
+      "path": "assets/globalchase-empire-immersive.png",
+      "bytes": 2233179,
+      "sha256": "fc67e10f0700529727924c6789bbab8b2ced5f63aa9fbe021d2692f5f9b76924",
+      "type": "verified raster image"
+    },
+    {
+      "path": "assets/globalchase-full-background.png",
+      "bytes": 2068415,
+      "sha256": "a0254658094ad090fafca7cd4876caed2c8f947c8e26f97afe5eca1c16cab448",
+      "type": "verified raster image"
+    },
+    {
+      "path": "assets/globalchase-red-masthead.png",
+      "bytes": 2239304,
+      "sha256": "762669269b990c5c38941b8ec2f81c0bb87ba9f3c23de877083c25ac3767da9e",
+      "type": "verified raster image"
+    },
+    {
+      "path": "assets/globalchase-season2-official.png",
+      "bytes": 1122497,
+      "sha256": "5bd2fccdacf1069bcf5980455bcf0965b867b117d241f14ffd0c31bd444dd880",
+      "type": "verified raster image"
+    },
+    {
+      "path": "assets/globalms-banner.png",
+      "bytes": 2884054,
+      "sha256": "667fc4e5ce3744c6953a7b2ac9e373fab8d03af4d0c77ef3ca8b055f3165b59a",
+      "type": "verified raster image"
+    },
+    {
+      "path": "assets/globalms-logo.png",
+      "bytes": 1480482,
+      "sha256": "9ba200efb921a0fec3930cc9fb77d9f573eaabe9d8bcf5f2a4befaad7cd35b40",
+      "type": "verified raster image"
+    },
+    {
+      "path": "assets/globalpw-banner.png",
+      "bytes": 2737179,
+      "sha256": "9f1858dd8666fa34de604955a505cf1270ac87e2c2589f9215d2ea7226a38a13",
+      "type": "verified raster image"
+    },
+    {
+      "path": "assets/globalpw-logo.png",
+      "bytes": 2139579,
+      "sha256": "c88f157327c1a0c67b239a0318ef12b42e6cd4865066e752e9f66d8d27a19d6b",
+      "type": "verified raster image"
+    },
+    {
+      "path": "assets/globalro-logo.png",
+      "bytes": 1734442,
+      "sha256": "9752188b6425a591df77198a1f8db84227490803d6fad96bd5c9585d03fc6068",
+      "type": "verified raster image"
+    },
+    {
+      "path": "assets/grandchase-heroes-banner.png",
+      "bytes": 2543443,
+      "sha256": "d9b2f5d9fb3762684fad3da5b599d5fc6a1c2fc0f58fd7beaded4e4483458822",
+      "type": "verified raster image"
+    },
+    {
+      "path": "assets/grandchase-smoky.png",
+      "bytes": 2109376,
+      "sha256": "bb3f9cfa2708ad26d83272986a4c8a260feef8b0de9f6c86d979b30b2bdecc87",
+      "type": "verified raster image"
+    },
+    {
+      "path": "assets/lass-ranking.png",
+      "bytes": 2018070,
+      "sha256": "3d2bfd98237a6f32b14cbf75abbb14b118cd059704b07b77a73b94ba8f13b34d",
+      "type": "verified raster image"
+    },
+    {
+      "path": "assets/legacy-art-0.jpeg",
+      "bytes": 313139,
+      "sha256": "1980826c29e527fa2e84c080a0de4bd20bc000ee069cad5df7340046be7eac7c",
+      "type": "verified raster image"
+    },
+    {
+      "path": "assets/mu-gbl-logo.png",
+      "bytes": 2443011,
+      "sha256": "6d5ef48bfc8542946698dc01900e37e83e10202bb61832167f4d9b4ba8588640",
+      "type": "verified raster image"
+    },
+    {
+      "path": "assets/mu-online-portal.png",
+      "bytes": 2507690,
+      "sha256": "c1b2f6492367de08d65a953cb8671d29ee8ee8b37a0becf34334e231f50961dd",
+      "type": "verified raster image"
+    },
+    {
+      "path": "assets/ragnarok-portal.png",
+      "bytes": 2962636,
+      "sha256": "913e49175e2272d3770935c1a7504866661d2f38a114c336a26c7857700780de",
+      "type": "verified raster image"
+    },
+    {
+      "path": "assets/ronan-download-client.png",
+      "bytes": 2002157,
+      "sha256": "52903c471d7e10bde04fd380d49a13b0aa1c8d69afa93a41734dcfe6d7a5e1cd",
+      "type": "verified raster image"
+    }
+  ]
+}
